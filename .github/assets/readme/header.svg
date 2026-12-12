@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="DuaCincin Code, coding agent di terminal">
+  <style>
+    .mono { font-family: ui-monospace, "JetBrains Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace }
+    .ring { fill: none; stroke-width: 13; stroke-linecap: round }
+    .a { stroke: #eed49a; animation: spin 9s linear infinite; transform-origin: 122px 130px }
+    .b { stroke: #d9bfe3; animation: spin 9s linear infinite reverse; transform-origin: 196px 130px }
+    .title { font-size: 46px; font-weight: 700; fill: #f6efe0 }
+    .sub { font-size: 19px; fill: #a9a1b8 }
+    .cursor { fill: #eed49a; animation: blink 1s steps(1) infinite }
+    .line { font-size: 17px; fill: #d9bfe3; opacity: 0; animation: cycle 9s infinite }
+    .l2 { animation-delay: 3s } .l3 { animation-delay: 6s }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes cycle { 0% { opacity: 0 } 4%, 30% { opacity: 1 } 34%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .a, .b, .cursor, .line { animation: none } .l1 { opacity: 1 } }
+  </style>
+  <rect width="900" height="260" rx="18" fill="#17131f"/>
+  <circle cx="122" cy="130" r="56" class="ring a" stroke-dasharray="290 62"/>
+  <circle cx="196" cy="130" r="56" class="ring b" stroke-dasharray="290 62"/>
+  <g class="mono">
+    <text x="300" y="112" class="title">duacincin code</text>
+    <text x="302" y="150" class="sub">Coding agent di terminal, berbahasa Indonesia</text>
+    <text x="302" y="196" class="line l1">❯ Claude · Codex · Antigravity dalam satu layar</text>
+    <text x="302" y="196" class="line l2">❯ Kena limit? Pindah ke akun berikutnya</text>
+    <text x="302" y="196" class="line l3">❯ /saldo menampilkan sisa limit per akun</text>
+    <rect x="286" y="182" width="9" height="18" class="cursor"/>
+  </g>
+</svg>

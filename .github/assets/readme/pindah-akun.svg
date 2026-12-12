@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="Permintaan ditolak akun 1 karena limit, lalu dijawab akun 2">
+  <style>
+    .mono { font-family: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace }
+    .box { fill: #241d35; stroke: #4a4060; stroke-width: 2 }
+    .t { font-size: 17px; fill: #f6efe0; text-anchor: middle }
+    .s { font-size: 13px; fill: #a9a1b8; text-anchor: middle }
+    .wire { fill: none; stroke: #4a4060; stroke-width: 2; stroke-dasharray: 5 6 }
+    .dot { r: 7px; opacity: 0 }
+    .d1 { fill: #eed49a; animation: go1 7s infinite }
+    .d2 { fill: #ef8a80; animation: back 7s infinite }
+    .d3 { fill: #eed49a; animation: go2 7s infinite }
+    .d4 { fill: #7fd39a; animation: done 7s infinite }
+    .hit { fill: none; stroke: #ef8a80; stroke-width: 3; opacity: 0; animation: hit 7s infinite }
+    .ok { fill: none; stroke: #7fd39a; stroke-width: 3; opacity: 0; animation: ok 7s infinite }
+    @keyframes go1 { 0% { transform: translate(230px,135px); opacity: 1 } 18% { transform: translate(560px,60px); opacity: 1 } 19%, 100% { opacity: 0 } }
+    @keyframes back { 0%, 24% { opacity: 0 } 25% { transform: translate(560px,60px); opacity: 1 } 40% { transform: translate(230px,135px); opacity: 1 } 41%, 100% { opacity: 0 } }
+    @keyframes go2 { 0%, 45% { opacity: 0 } 46% { transform: translate(230px,135px); opacity: 1 } 63% { transform: translate(560px,210px); opacity: 1 } 64%, 100% { opacity: 0 } }
+    @keyframes done { 0%, 70% { opacity: 0 } 71% { transform: translate(560px,210px); opacity: 1 } 88% { transform: translate(230px,135px); opacity: 1 } 89%, 100% { opacity: 0 } }
+    @keyframes hit { 0%, 17% { opacity: 0 } 19%, 95% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes ok { 0%, 63% { opacity: 0 } 65%, 95% { opacity: 1 } 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none } .hit, .ok { animation: none; opacity: 1 } }
+  </style>
+  <rect width="900" height="270" rx="18" fill="#17131f"/>
+  <path class="wire" d="M230 135 L560 60 M230 135 L560 210"/>
+  <rect class="box" x="40" y="100" width="190" height="70" rx="12"/>
+  <rect class="box" x="560" y="25" width="300" height="70" rx="12"/>
+  <rect class="box" x="560" y="175" width="300" height="70" rx="12"/>
+  <rect class="hit" x="560" y="25" width="300" height="70" rx="12"/>
+  <rect class="ok" x="560" y="175" width="300" height="70" rx="12"/>
+  <g class="mono">
+    <text x="135" y="132" class="t">Permintaanmu</text><text x="135" y="153" class="s">satu kali ketik</text>
+    <text x="710" y="57" class="t">Akun 1</text><text x="710" y="79" class="s">limit tercapai</text>
+    <text x="710" y="207" class="t">Akun 2</text><text x="710" y="229" class="s">menjawab</text>
+  </g>
+  <circle r="7" class="dot d1"/><circle r="7" class="dot d2"/><circle r="7" class="dot d3"/><circle r="7" class="dot d4"/>
+</svg>
