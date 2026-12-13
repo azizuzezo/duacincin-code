@@ -32,7 +32,7 @@ Ketik `/sambung` untuk menyambungkan akun, lalu `/model` untuk memilih model.
 - 🇮🇩 **Bahasa Indonesia** sebagai bawaan, Inggris lewat `/bahasa`.
 - 🔌 **Banyak penyedia:** V2 (login Google), API key sendiri, endpoint kompatibel OpenAI.
 - 🤝 **Agen yang sudah kamu pasang:** Claude Code, Codex, dan Antigravity muncul di `/model` dan memakai login-nya masing-masing.
-- 🔁 **Multi-akun dengan pindah otomatis** saat kena limit, diatur lewat `/akun` *(menyusul di 0.1.5)*.
+- 🔁 **Multi-akun dengan pindah otomatis** saat kena limit, diatur lewat `/akun`.
 - 📊 **`/saldo`:** credit, limit paket, dan waktu reset dalam satu tempat.
 - 🧭 **Dua mode:** *Bangun* untuk mengerjakan, *Rencana* untuk menyusun rencana dulu.
 
@@ -45,8 +45,7 @@ Ketik `/sambung` untuk menyambungkan akun, lalu `/model` untuk memilih model.
 
 ## Multi-akun
 
-> [!NOTE]
-> `/akun` dan pindah akun otomatis untuk Codex dan Antigravity **belum terbit**. Keduanya menyusul di versi **0.1.5**; yang ada di npm sekarang 0.1.4.
+> Butuh versi **0.1.5** atau lebih baru. Perbarui dengan `npm install -g duacincin-code@latest`.
 
 <p align="center"><img src=".github/assets/readme/pindah-akun.svg" alt="Akun 1 kena limit, akun 2 menjawab" width="900"></p>
 
