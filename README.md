@@ -25,12 +25,12 @@ cd folder-proyek-kamu
 dccode
 ```
 
-Ketik `/sambung` untuk menyambungkan akun, lalu `/model` untuk memilih model.
+Ketik `/sambung` untuk menyambungkan penyedia (atau `/akun` untuk akun DuaCincin V2), lalu `/model` untuk memilih model.
 
 ## Fitur
 
 - 🇮🇩 **Bahasa Indonesia** sebagai bawaan, Inggris lewat `/bahasa`.
-- 🔌 **Banyak penyedia:** V2 (login Google), API key sendiri, endpoint kompatibel OpenAI.
+- 🔌 **Banyak penyedia:** V2 (login Google lewat `/akun`), HowToFix, API key sendiri, endpoint kompatibel OpenAI (Base URL sendiri).
 - 🤝 **Agen yang sudah kamu pasang:** Claude Code, Codex, dan Antigravity muncul di `/model` dan memakai login-nya masing-masing.
 - 🔁 **Multi-akun dengan pindah otomatis** saat kena limit, diatur lewat `/akun`.
 - 📊 **`/saldo`:** credit, limit paket, dan waktu reset dalam satu tempat.
@@ -42,6 +42,15 @@ Ketik `/sambung` untuk menyambungkan akun, lalu `/model` untuk memilih model.
     <td width="50%"><img src=".github/assets/readme/model.png" alt="Daftar model"><br><sub>Model Codex dan Antigravity di <code>/model</code></sub></td>
   </tr>
 </table>
+
+## Penyedia sendiri
+
+Lewat `/sambung` (atau `/connect`):
+
+- **HowToFix:** isi API key HowToFix. Daftar model mengikuti paket key itu.
+- **Custom (API + Base URL):** untuk layanan lain yang kompatibel OpenAI. Isi API key dan Base URL, misalnya `https://contoh.com/v1`. Alamat `http` hanya diterima untuk komputer sendiri (`localhost`).
+
+Daftar `/sambung` hanya memuat penyedia yang umum dipakai. Penyedia lain tetap bisa dipasang lewat config. Akun DuaCincin V2 masuk dan diatur lewat `/akun`.
 
 ## Multi-akun
 
@@ -137,7 +146,7 @@ Pemberitahuan pindah akun ada di blok **thought** (klik `+ 1 thought`):
 | `alt+m` | `/model` | pilih model |
 | `shift+tab` | `/agen` | ganti Bangun / Rencana |
 | `alt+u` | `/saldo` | saldo dan pemakaian |
-| | `/akun` | tambah dan atur akun agen |
+| | `/akun` | akun DuaCincin V2 dan akun agen |
 | `f1` | `/bantuan` | semua tombol |
 
 ## Lisensi dan asal kode
@@ -145,3 +154,15 @@ Pemberitahuan pindah akun ada di blok **thought** (klik `+ 1 thought`):
 DuaCincin Code adalah pengembangan dari [OpenCode](https://github.com/anomalyco/opencode). Lisensi MIT, lihat [LICENSE](LICENSE).
 
 Claude Code, Codex, dan Antigravity adalah produk milik pembuatnya masing-masing. Proyek ini tidak berafiliasi dengan mereka.
+
+## Update
+
+DuaCincin Code memeriksa versi baru di npm secara berkala. Kalau ada, muncul pemberitahuan di layar; ketik `/update` untuk memasang, atau jalankan `dccode upgrade`. Untuk mematikan pemeriksaan, isi `"update": "disable"` di `~/.config/dccode/dccode.jsonc`.
+
+## Status Discord
+
+Kalau aplikasi Discord desktop sedang terbuka, profil Anda menampilkan bahwa Anda memakai DuaCincin Code: sedang bekerja atau menunggu, nama model, dan lamanya. Nama folder proyek, isi percakapan, dan kode **tidak** dikirim. Ketik `/discord` untuk mematikan atau menyalakan. Untuk ikut menampilkan nama folder:
+
+```json
+{ "discord": { "project": true } }
+```
